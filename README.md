@@ -87,9 +87,7 @@ Rating : One
 
 ### CSV Output
 
-```md
 ![CSV Output](csv.png)
-```
 
 ---
 
