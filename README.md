@@ -33,32 +33,26 @@ Book Data Web Scraper is a Python-based automation project that extracts book in
 
 ## How to Run
 
-### 1. Clone the Repository
+1. Clone or download the repository.
 
-```bash
-git clone <repository-link>
-```
-
-### 2. Install Required Libraries
+2. Install the required libraries:
 
 ```bash
 pip install requests beautifulsoup4
 ```
 
-### 3. Run the Script
+3. Run the Python script:
 
 ```bash
 python web_scraper.py
 ```
 
-### 4. View Output
+4. The scraper will:
+   - Extract book titles, prices, and ratings from the website.
+   - Display the extracted data in the terminal.
+   - Save the data automatically in `books_data.csv`.
 
-The extracted data will be displayed in the terminal and saved automatically in:
-
-```text
-books_data.csv
-```
-
+5. Open `books_data.csv` in Excel or any spreadsheet application to view the structured output.
 ---
 
 ## Output
@@ -88,13 +82,13 @@ Title : Tipping the Velvet
 Price : £53.74
 Rating : One
 ```
+![Terminal Output](output1.png)
+![Terminal Output](output2.png)
 
 ### CSV Output
 
-Add your CSV output screenshot here.
-
 ```md
-![CSV Output](output.png)
+![CSV Output](csv.png)
 ```
 
 ---
