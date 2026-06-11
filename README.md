@@ -1,4 +1,4 @@
-# 📚 Book Data Web Scraper
+# Book Data Web Scraper
 
 ## Overview
 
